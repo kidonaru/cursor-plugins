@@ -5,7 +5,7 @@ description: Configure which models pstack uses per role and at what reasoning b
 
 # Setup pstack
 
-In Claude Code, read [the Claude Code adapter](../../docs/harness/claude-code.md) once per session before you follow this skill. It maps the Cursor names in pstack skills to Claude Code.
+Before following this skill, read your host's adapter once per session. Use the [Claude Code adapter](../../docs/harness/claude-code.md) in Claude Code and the [Codex adapter](../../docs/harness/codex.md) in Codex.
 
 Write `~/.cursor/rules/pstack-models.mdc`, an always-applied rule that sets pstack's model per role.
 

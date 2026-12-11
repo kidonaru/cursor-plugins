@@ -14,6 +14,8 @@ Cursor confirms the plugin is installed.
 
 In Claude Code, run `/plugin marketplace add cursor/plugins`, then `/plugin install pstack@cursor-plugins`. Claude Code prefixes plugin commands, so each command in this guide takes a `pstack:` prefix there, such as `/pstack:setup-pstack`, which writes its model rule to `~/.claude/rules/pstack-models.md`. The [Claude Code adapter](../harness/claude-code.md) covers the other differences.
 
+In Codex, run `codex plugin marketplace add .` from this repository's root, then `codex plugin add pstack@cursor-plugins`. Start a new session and select pstack's `poteto-mode` from the `$` skill picker. Codex uses its own model and reasoning settings, so you can go straight to your first task. See the [Codex adapter](../harness/codex.md) for tool mappings.
+
 ## Pick your models
 
 Run:

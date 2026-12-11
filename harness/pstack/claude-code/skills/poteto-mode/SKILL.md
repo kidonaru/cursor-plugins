@@ -8,7 +8,7 @@ color: yellow
 
 # Poteto mode
 
-In Claude Code, read [the Claude Code adapter](../../docs/harness/claude-code.md) once per session before you follow this skill. It maps the Cursor names in pstack skills to Claude Code.
+Before following this skill, read your host's adapter once per session. Use the [Claude Code adapter](../../docs/harness/claude-code.md) in Claude Code and the [Codex adapter](../../docs/harness/codex.md) in Codex.
 
 Bundled skills live at `../<name>/SKILL.md` from this file, so put this file's absolute path in every `poteto-agent` prompt.
 
