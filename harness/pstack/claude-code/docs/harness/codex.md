@@ -14,6 +14,10 @@ Use these mappings for Cursor terms in pstack. Resolve `<pstack>` from the insta
 
 ## Subagents and models
 
+Use `gpt-6.3-astra` (GPT-6.3 Astra) for pstack subagents in Codex. Use `low` for mechanical edits, straightforward checks, and other routine tasks. Use `medium` for implementation, debugging, design, and reviews that require judgment.
+
+Apply this policy before any pstack playbook's Cursor model, budget, or fallback instructions. Pass the model and reasoning effort explicitly when the Codex delegation tool exposes those fields. If the tool can only inherit settings, delegate only when the inherited settings match the requested model and effort. Otherwise complete the work in the current session and mention why delegation was unavailable.
+
 | Cursor | Codex |
 | --- | --- |
 | `poteto-agent`, `comment-sicko` | Give the default agent the relevant instructions from `<pstack>/agents/<name>.md` in its brief. Use the Markdown body as instructions. |
@@ -22,8 +26,8 @@ Use these mappings for Cursor terms in pstack. Resolve `<pstack>` from the insta
 | `run_in_background: true` | Spawn the agent, continue independent work, and wait for its result when the next step depends on it. |
 | `resume` | Follow up with the existing agent if the tool supports it. Otherwise pass the prior result and workspace path to a new agent. |
 | `file_attachments` | Give the agent paths it can read. |
-| Cursor model slugs such as `claude-`, `grok-`, and `gpt-`; `auto` and `inherit-parent` | Inherit the current Codex model and reasoning settings. Use an explicit model or effort only when authorized and supported by the current tool. Report panel seats that share a model when a workflow calls for different vendors. |
-| `pstack-models.mdc` and `setup-pstack` | Configure model and reasoning in Codex. The Cursor role file and setup questionnaire do not apply. Start with the `poteto-mode` skill. |
+| Cursor model slugs such as `claude-`, `grok-`, and `gpt-`; `auto` and `inherit-parent` | Apply the Codex subagent policy above. Report shared model usage when a panel calls for different vendors. |
+| `pstack-models.mdc` and `setup-pstack` | The Codex subagent defaults are defined above. Start with the `poteto-mode` skill and skip the Cursor role file and setup questionnaire. |
 
 ## Paths and integrations
 
